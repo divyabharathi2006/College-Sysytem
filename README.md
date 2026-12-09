@@ -1,4 +1,4 @@
-# College Attendance Prediction System
+#                                                 College Attendance Prediction System
 ![](College.png)
 A Flask-based attendance management and prediction system for institutional use. Production startup never creates, drops, or resets tables; initialize and upgrade the schema explicitly with Flask-Migrate.
 
@@ -31,7 +31,7 @@ The homepage gallery loads three illustrative stock photos directly from the thi
 - Python 3.11+
 - Dependencies in `requirements.txt`
 
-## Sytem Architecture Diagram
+##                                                            Sytem Architecture Diagram
 
 ![Sytem Architecture Diagram](Diagram.png)
 ## First-time setup
