@@ -1,7 +1,18 @@
 <!-- cinematic-vfx-2026:begin -->
-<p align="center">
-  <img src="./readme-vfx/cinematic-2026.svg" width="100%" alt="College Attendance System — ATTENDANCE  /  ANALYTICS  /  MANAGEMENT" />
-</p>
+<p align="center"><img src="./readme-vfx/cinematic-2026.svg" width="100%" alt="Project-specific animated artwork" /></p>
+
+## Campus console
+
+| Academic workspace | What to explore |
+| --- | --- |
+| Student records | Registry and role-based access |
+| Attendance | Recording and management workflows |
+| Analytics | Attendance prediction |
+
+> **Design note:** The dashboard above is illustrative, not actual attendance data.
+
+[Explore the repository files](../../tree/main)
+
 <!-- cinematic-vfx-2026:end -->
 
 
