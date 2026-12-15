@@ -11,7 +11,7 @@
 
 > **Design note:** The dashboard above is illustrative, not actual attendance data.
 
-[Explore the repository files](../../tree/main)
+[Explore the repository files](https://github.com/divyabharathi2006/College-Sysytem/tree/main)
 
 <!-- cinematic-vfx-2026:end -->
 
